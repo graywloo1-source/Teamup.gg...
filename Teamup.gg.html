@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<!-- saved from url=(0197)file:///C:/Users/itsli/AppData/Local/Packages/12030rocksdanister.LivelyWallpaper_97hta09mmv6hy/LocalCache/Local/Lively%20Wallpaper/Library/wallpapers/mylulkt4.dn1/js/threejs/jsm/controls/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teamup.gg</title>
+  <link rel="stylesheet" href="./Teamup.gg_files/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="logo">TGG
+        </span>
+        <div>
+          <h1>Teamup.gg</h1>
+          <p>Find squad members for Roblox, Valorant, Minecraft, Fortnite and more.</p>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="file:///C:/Users/itsli/AppData/Local/Packages/12030rocksdanister.LivelyWallpaper_97hta09mmv6hy/LocalCache/Local/Lively%20Wallpaper/Library/wallpapers/mylulkt4.dn1/js/threejs/jsm/controls/index.html#browse">Browse</a>
+        <a href="file:///C:/Users/itsli/AppData/Local/Packages/12030rocksdanister.LivelyWallpaper_97hta09mmv6hy/LocalCache/Local/Lively%20Wallpaper/Library/wallpapers/mylulkt4.dn1/js/threejs/jsm/controls/index.html#post">Post</a>
+        <a href="file:///C:/Users/itsli/AppData/Local/Packages/12030rocksdanister.LivelyWallpaper_97hta09mmv6hy/LocalCache/Local/Lively%20Wallpaper/Library/wallpapers/mylulkt4.dn1/js/threejs/jsm/controls/index.html#info">How it works</a>
+        <div class="account-wrapper">
+          <button id="account-btn" class="button button-secondary">Grayplayz-_-</button>
+          <div id="account-menu" class="account-menu" style="display:none;">
+            <button id="change-name-btn" type="button" class="account-menu-item">Profile</button>
+            <button id="logout-btn" type="button" class="account-menu-item">Logout</button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">One place for all your squads</p>
+          <h2>Stop switching servers. Find teammates fast across games.</h2>
+          <p>Browse live group requests, post your own game session, and connect with players for Roblox, Valorant, Minecraft, Fortnite, Apex Legends, and more.</p>
+          <div class="game-characters" aria-label="Featured game characters">
+          </div>
+          <a class="button button-primary" href="file:///C:/Users/itsli/AppData/Local/Packages/12030rocksdanister.LivelyWallpaper_97hta09mmv6hy/LocalCache/Local/Lively%20Wallpaper/Library/wallpapers/mylulkt4.dn1/js/threejs/jsm/controls/index.html#browse">Browse Posts</a>
+        </div>
+        <div class="hero-panel">
+          <div id="listing-preview" class="listing-preview">
+    <div class="people-count-box">
+      <div class="people-count-label">Live players on the website</div>
+      <div class="people-count-number">7</div>
+    </div>
+  </div>
+        </div>
+        </div>
+    </section>
+
+    <section id="online" class="container section">
+      <div class="section-heading">
+        <h2>Players online (live)</h2>
+        <p>Quick view of how many players are active per game. Click a game to filter posts.</p>
+      </div>
+      <div id="online-players" class="server-filter-group" aria-label="Players online by game"><button type="button" class="button button-secondary server-button" data-game="Apex Legends">Apex Legends — 468,353 players</button><button type="button" class="button button-secondary server-button" data-game="Fortnite">Fortnite — 4,555,495 players</button><button type="button" class="button button-secondary server-button" data-game="Genshin Impact">Genshin Impact — 512,236 players</button><button type="button" class="button button-secondary server-button" data-game="Minecraft">Minecraft — 1,394,124 players</button><button type="button" class="button button-secondary server-button" data-game="Marvel Rivals">Marvel Rivals — 20,886 players</button><button type="button" class="button button-secondary server-button" data-game="Overwatch 2">Overwatch 2 — 680,065 players</button><button type="button" class="button button-secondary server-button" data-game="Rainbow Six Siege">Rainbow Six Siege — 160,774 players</button><button type="button" class="button button-secondary server-button" data-game="Roblox">Roblox — 1,949,437 players</button><button type="button" class="button button-secondary server-button" data-game="Rocket League">Rocket League — 129,918 players</button><button type="button" class="button button-secondary server-button" data-game="Valorant">Valorant — 899,672 players</button><div style="margin-top: 0.75rem; color: rgb(148, 163, 184); font-size: 0.85rem;">Players worldwide right now • Updated 1:30:28 PM</div></div>
+    </section>
+
+    <section id="browse" class="container section">
+      <div class="section-heading">
+        <h2>Browse current posts</h2>
+        <p>Filter by the game you want to play and join a session instantly.</p>
+      </div>
+      <div class="filters">
+        <label>
+          Games
+          <select id="game-filter" aria-label="Filter by game"><option value="all">All games</option><option value="Apex Legends">Apex Legends</option><option value="Fortnite">Fortnite</option><option value="Genshin Impact">Genshin Impact</option><option value="Marvel Rivals">Marvel Rivals</option><option value="Minecraft">Minecraft</option><option value="Overwatch 2">Overwatch 2</option><option value="Rainbow Six Siege">Rainbow Six Siege</option><option value="Roblox">Roblox</option><option value="Rocket League">Rocket League</option><option value="Valorant">Valorant</option></select>
+        </label>
+        <label>
+          Role
+          <select id="role-filter" aria-label="Filter by role">
+            <option value="all">All roles</option>
+            <option value="Any">Any</option>
+            <option value="DPS">DPS</option>
+            <option value="Support">Support</option>
+            <option value="Tank">Tank</option>
+            <option value="Builder">Builder</option>
+          </select>
+        </label>
+        <label>
+          Rank
+          <select id="rank-filter" aria-label="Filter by rank"><option value="all">All ranks</option><option value="none">No rank</option><option disabled="">--- Ranks by game ---</option><option value="Apex Legends::Rookie">Rookie (Apex Legends)</option><option value="Apex Legends::Bronze">Bronze (Apex Legends)</option><option value="Apex Legends::Silver">Silver (Apex Legends)</option><option value="Apex Legends::Gold">Gold (Apex Legends)</option><option value="Apex Legends::Platinum">Platinum (Apex Legends)</option><option value="Apex Legends::Diamond">Diamond (Apex Legends)</option><option value="Apex Legends::Master">Master (Apex Legends)</option><option value="Apex Legends::Apex Predator">Apex Predator (Apex Legends)</option><option value="Fortnite::Bronze">Bronze (Fortnite)</option><option value="Fortnite::Silver">Silver (Fortnite)</option><option value="Fortnite::Gold">Gold (Fortnite)</option><option value="Fortnite::Platinum">Platinum (Fortnite)</option><option value="Fortnite::Diamond">Diamond (Fortnite)</option><option value="Fortnite::Elite">Elite (Fortnite)</option><option value="Fortnite::Champion">Champion (Fortnite)</option><option value="Fortnite::Unreal">Unreal (Fortnite)</option><option value="Genshin Impact::No Rank">No Rank (Genshin Impact)</option><option value="Genshin Impact::Traveler">Traveler (Genshin Impact)</option><option value="Genshin Impact::Adventurer">Adventurer (Genshin Impact)</option><option value="Genshin Impact::Veteran">Veteran (Genshin Impact)</option><option value="Genshin Impact::Expert">Expert (Genshin Impact)</option><option value="Minecraft::No Rank">No Rank (Minecraft)</option><option value="Minecraft::Novice">Novice (Minecraft)</option><option value="Minecraft::Apprentice">Apprentice (Minecraft)</option><option value="Minecraft::Adept">Adept (Minecraft)</option><option value="Minecraft::Expert">Expert (Minecraft)</option><option value="Minecraft::Master">Master (Minecraft)</option><option value="Marvel Rivals::No Rank">No Rank (Marvel Rivals)</option><option value="Marvel Rivals::Bronze">Bronze (Marvel Rivals)</option><option value="Marvel Rivals::Silver">Silver (Marvel Rivals)</option><option value="Marvel Rivals::Gold">Gold (Marvel Rivals)</option><option value="Marvel Rivals::Platinum">Platinum (Marvel Rivals)</option><option value="Marvel Rivals::Diamond">Diamond (Marvel Rivals)</option><option value="Marvel Rivals::Champion">Champion (Marvel Rivals)</option><option value="Overwatch 2::No Rank">No Rank (Overwatch 2)</option><option value="Overwatch 2::Bronze">Bronze (Overwatch 2)</option><option value="Overwatch 2::Silver">Silver (Overwatch 2)</option><option value="Overwatch 2::Gold">Gold (Overwatch 2)</option><option value="Overwatch 2::Platinum">Platinum (Overwatch 2)</option><option value="Overwatch 2::Diamond">Diamond (Overwatch 2)</option><option value="Overwatch 2::Master">Master (Overwatch 2)</option><option value="Overwatch 2::Grandmaster">Grandmaster (Overwatch 2)</option><option value="Overwatch 2::Top 500">Top 500 (Overwatch 2)</option><option value="Rainbow Six Siege::No Rank">No Rank (Rainbow Six Siege)</option><option value="Rainbow Six Siege::Copper">Copper (Rainbow Six Siege)</option><option value="Rainbow Six Siege::Bronze">Bronze (Rainbow Six Siege)</option><option value="Rainbow Six Siege::Silver">Silver (Rainbow Six Siege)</option><option value="Rainbow Six Siege::Gold">Gold (Rainbow Six Siege)</option><option value="Rainbow Six Siege::Platinum">Platinum (Rainbow Six Siege)</option><option value="Rainbow Six Siege::Diamond">Diamond (Rainbow Six Siege)</option><option value="Rainbow Six Siege::Champion">Champion (Rainbow Six Siege)</option><option value="Roblox::No Rank">No Rank (Roblox)</option><option value="Roblox::Beginner">Beginner (Roblox)</option><option value="Roblox::Intermediate">Intermediate (Roblox)</option><option value="Roblox::Advanced">Advanced (Roblox)</option><option value="Roblox::Expert">Expert (Roblox)</option><option value="Rocket League::No Rank">No Rank (Rocket League)</option><option value="Rocket League::Bronze">Bronze (Rocket League)</option><option value="Rocket League::Silver">Silver (Rocket League)</option><option value="Rocket League::Gold">Gold (Rocket League)</option><option value="Rocket League::Platinum">Platinum (Rocket League)</option><option value="Rocket League::Diamond">Diamond (Rocket League)</option><option value="Rocket League::Champion">Champion (Rocket League)</option><option value="Rocket League::Grand Champion">Grand Champion (Rocket League)</option><option value="Rocket League::Supersonic Legend">Supersonic Legend (Rocket League)</option><option value="Valorant::No Rank">No Rank (Valorant)</option><option value="Valorant::Iron">Iron (Valorant)</option><option value="Valorant::Bronze">Bronze (Valorant)</option><option value="Valorant::Silver">Silver (Valorant)</option><option value="Valorant::Gold">Gold (Valorant)</option><option value="Valorant::Platinum">Platinum (Valorant)</option><option value="Valorant::Diamond">Diamond (Valorant)</option><option value="Valorant::Ascendant">Ascendant (Valorant)</option><option value="Valorant::Immortal">Immortal (Valorant)</option><option value="Valorant::Radiant">Radiant (Valorant)</option></select>
+        </label>
+      </div>
+      <div class="server-filter-group" aria-label="Server region filters">
+        <button type="button" class="button button-secondary server-button active" data-region="All regions">All regions</button>
+        <button type="button" class="button button-secondary server-button" data-region="North America East">North America East</button>
+        <button type="button" class="button button-secondary server-button" data-region="North America West">North America West</button>
+        <button type="button" class="button button-secondary server-button" data-region="South America">South America</button>
+        <button type="button" class="button button-secondary server-button" data-region="EU">EU</button>
+        <button type="button" class="button button-secondary server-button" data-region="Asia">Asia</button>
+        <button type="button" class="button button-secondary server-button" data-region="Oceania">Oceania</button>
+        <button type="button" class="button button-secondary server-button" data-region="Africa">Africa</button>
+        <button type="button" class="button button-secondary server-button" data-region="Middle East">Middle East</button>
+      </div>
+      <div id="compatibility-message" class="compatibility-message" aria-live="polite"></div>
+      <div id="post-list" class="post-list"><article class="post-card">
+    <div class="post-meta-compact">
+      <span class="game-pill"><strong>Apex Legends</strong></span>
+      <span class="rank-pill">Diamond</span>
+      <span class="author-pill">Grayplayz-_-</span>
+      <span class="time-pill">18m ago</span>
+    </div>
+    <span class="gamemode-badge">Ranked Trios</span>
+    <p class="post-desc-compact"></p>
+    <div class="post-actions-compact">
+      <button class="button button-primary request-button" type="button">Chat</button>
+      <button class="button button-secondary profile-button" type="button" title="View this player&#39;s profile">Profile</button>
+    </div>
+  </article><article class="post-card">
+    <div class="post-meta-compact">
+      <span class="game-pill"><strong>Minecraft</strong></span>
+      <span class="rank-pill">Adept Builder</span>
+      <span class="author-pill">BuilderBee</span>
+      <span class="time-pill">2h ago</span>
+    </div>
+    
+    <p class="post-desc-compact">Need 2 players for a survival co-op world. Looking for friendly builders and explorers.</p>
+    <div class="post-actions-compact">
+      <button class="button button-primary request-button" type="button">Chat</button>
+      <button class="button button-secondary profile-button" type="button" title="View this player&#39;s profile">Profile</button>
+    </div>
+  </article><article class="post-card">
+    <div class="post-meta-compact">
+      <span class="game-pill"><strong>Roblox</strong></span>
+      <span class="rank-pill">Rising Star</span>
+      <span class="author-pill">RBX_Gamer</span>
+      <span class="time-pill">1h ago</span>
+    </div>
+    
+    <p class="post-desc-compact">Playing a Roblox adventure game, need 3 more players. Friendly and beginner-friendly.</p>
+    <div class="post-actions-compact">
+      <button class="button button-primary request-button" type="button">Chat</button>
+      <button class="button button-secondary profile-button" type="button" title="View this player&#39;s profile">Profile</button>
+    </div>
+  </article></div>
+    </section>
+
+
+    <div id="team-overlay" class="team-overlay" style="display:none;">
+      <div class="team-overlay-card">
+        <div class="team-overlay-header">
+          <h2>Tell us about yourself</h2>
+          <button type="button" id="team-close" class="button button-secondary">Close</button>
+        </div>
+        <p>Fill out as much as you want to help us find the right teammates for you.</p>
+        <form id="team-form" class="team-form">
+          <div class="form-grid">
+            <fieldset>
+              <legend>Personal</legend>
+              <label>
+                Age from
+                <select id="age-from">
+                  <option value="10">10</option>
+                  <option value="13">13</option>
+                  <option value="16">16</option>
+                  <option value="18">18</option>
+                  <option value="20">20</option>
+                  <option value="25">25</option>
+                  <option value="30">30</option>
+                  <option value="40">40</option>
+                  <option value="50">50</option>
+                </select>
+              </label>
+              <label>
+                Age to
+                <select id="age-to">
+                  <option value="17">17</option>
+                  <option value="18">18</option>
+                  <option value="20">20</option>
+                  <option value="25">25</option>
+                  <option value="30">30</option>
+                  <option value="40">40</option>
+                  <option value="50">50</option>
+                  <option value="60">60</option>
+                </select>
+              </label>
+              <label>
+                Location
+                <select id="location">
+                  <option value="All regions">All regions</option>
+                  <option value="North America East">North America East</option>
+                  <option value="North America West">North America West</option>
+                  <option value="South America">South America</option>
+                  <option value="EU">EU</option>
+                  <option value="Asia">Asia</option>
+                  <option value="Oceania">Oceania</option>
+                  <option value="Africa">Africa</option>
+                  <option value="Middle East">Middle East</option>
+                </select>
+              </label>
+            </fieldset>
+            <fieldset>
+              <legend>Communication</legend>
+              <label>
+                Language
+                <select id="language">
+                  <option value="English">English</option>
+                  <option value="Spanish">Spanish</option>
+                  <option value="Portuguese">Portuguese</option>
+                  <option value="French">French</option>
+                  <option value="German">German</option>
+                  <option value="Chinese">Chinese</option>
+                  <option value="Japanese">Japanese</option>
+                  <option value="Korean">Korean</option>
+                </select>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" id="microphone">
+                Must have a microphone and be willing to communicate.
+              </label>
+            </fieldset>
+            <fieldset>
+              <legend>Time available</legend>
+              <label>
+                Timezone
+                <select id="timezone">
+                  <option value="EST">EST</option>
+                  <option value="EDT">EDT</option>
+                  <option value="CST">CST</option>
+                  <option value="CDT">CDT</option>
+                  <option value="MST">MST</option>
+                  <option value="MDT">MDT</option>
+                  <option value="PST">PST</option>
+                  <option value="PDT">PDT</option>
+                  <option value="GMT">GMT</option>
+                  <option value="UTC">UTC</option>
+                </select>
+              </label>
+            </fieldset>
+          </div>
+          <div class="form-actions">
+            <button type="button" id="team-back" class="button button-secondary">Back</button>
+            <button type="submit" class="button button-primary">Save</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <section id="post" class="container section section-secondary">
+      <div class="section-heading">
+        <h2>Post your own teamup request!</h2>
+        <p>Reach other players without needing Discord or multiple communities.</p>
+      </div>
+      <form id="post-form" class="post-form">
+        <div class="form-grid">
+          <label>
+            Game
+            <select id="game" required=""><option value="" disabled="">Select a game</option><option value="Apex Legends">Apex Legends</option><option value="Fortnite">Fortnite</option><option value="Genshin Impact">Genshin Impact</option><option value="Marvel Rivals">Marvel Rivals</option><option value="Minecraft">Minecraft</option><option value="Overwatch 2">Overwatch 2</option><option value="Rainbow Six Siege">Rainbow Six Siege</option><option value="Roblox">Roblox</option><option value="Rocket League">Rocket League</option><option value="Valorant">Valorant</option></select>
+          </label>
+          <label>
+            Your name
+            <input id="author" type="text" placeholder="Username or handle" required="">
+            <p id="username-error" class="input-error" style="display:none;color:#fca5a5;margin:0.25rem 0 0;font-size:0.95rem;">Inappropriate language detected in username.</p>
+          </label>
+          <label>
+            Role / Goal
+            <select id="role" required="">
+              <option value="Any">Any</option>
+              <option value="DPS">DPS</option>
+              <option value="Support">Support</option>
+              <option value="Tank">Tank</option>
+              <option value="Builder">Builder</option>
+            </select>
+          </label>
+          <label>
+            Rank
+            <select id="rank" required=""><option value="" disabled="">Rank</option><option value="none">No rank (casual)</option></select>
+          </label>
+          <label>
+            Age
+            <select id="age" required="">
+              <!-- ages 10 to 60 -->
+              <option value="">Select age</option>
+              <option value="10">10</option>
+              <option value="11">11</option>
+              <option value="12">12</option>
+              <option value="13">13</option>
+              <option value="14">14</option>
+              <option value="15">15</option>
+              <option value="16">16</option>
+              <option value="17">17</option>
+              <option value="18">18</option>
+              <option value="19">19</option>
+              <option value="20">20</option>
+              <option value="21">21</option>
+              <option value="22">22</option>
+              <option value="23">23</option>
+              <option value="24">24</option>
+              <option value="25">25</option>
+              <option value="26">26</option>
+              <option value="27">27</option>
+              <option value="28">28</option>
+              <option value="29">29</option>
+              <option value="30">30</option>
+              <option value="31">31</option>
+              <option value="32">32</option>
+              <option value="33">33</option>
+              <option value="34">34</option>
+              <option value="35">35</option>
+              <option value="36">36</option>
+              <option value="37">37</option>
+              <option value="38">38</option>
+              <option value="39">39</option>
+              <option value="40">40</option>
+              <option value="41">41</option>
+              <option value="42">42</option>
+              <option value="43">43</option>
+              <option value="44">44</option>
+              <option value="45">45</option>
+              <option value="46">46</option>
+              <option value="47">47</option>
+              <option value="48">48</option>
+              <option value="49">49</option>
+              <option value="50">50</option>
+              <option value="51">51</option>
+              <option value="52">52</option>
+              <option value="53">53</option>
+              <option value="54">54</option>
+              <option value="55">55</option>
+              <option value="56">56</option>
+              <option value="57">57</option>
+              <option value="58">58</option>
+              <option value="59">59</option>
+              <option value="60">60</option>
+            </select>
+          </label>
+          <label>
+            Platform / Server
+            <select id="platform" required="">
+              <option value="PC">PC</option>
+              <option value="Xbox">Xbox</option>
+              <option value="PS5">PS5</option>
+              <option value="PS4">PS4</option>
+              <option value="Nintendo">Nintendo</option>
+              <option value="Mobile">Mobile</option>
+              <option value="Java">Java</option>
+              <option value="Bedrock">Bedrock</option>
+            </select>
+          </label>
+          <label>
+            Server
+            <select id="server" required="">
+              <option value="" disabled="" selected="">Select a server</option>
+              <option value="North America East">North America East</option>
+              <option value="North America West">North America West</option>
+              <option value="South America">South America</option>
+              <option value="EU">EU</option>
+              <option value="Asia">Asia</option>
+              <option value="Oceania">Oceania</option>
+              <option value="Africa">Africa</option>
+              <option value="Middle East">Middle East</option>
+            </select>
+          </label>
+          <label>
+            Game Mode
+            <select id="gamemode" required=""><option value="" disabled="">Select game mode</option><option value="Any">Any</option><option value="Casual">Casual</option><option value="Competitive">Competitive</option></select>
+          </label>
+        </div>
+        <label class="full-width">
+          Description
+          <textarea id="description" rows="4" placeholder="What are you looking for?"></textarea>
+          <p id="description-error" class="input-error" style="display:none;color:#fca5a5;margin:0.25rem 0 0;font-size:0.95rem;">Inappropriate language detected in description.</p>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="button button-primary">Post Listing</button>
+          <button type="button" class="button button-secondary" id="clear-storage">Clear saved posts</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Auth Modal -->
+    <div id="auth-modal" class="modal" style="display:none;">
+      <div class="modal-content">
+        <button id="close-auth-modal" class="modal-close" type="button">×</button>
+        <div id="login-form" class="auth-form">
+          <h2>Login to Teamup.gg</h2>
+          <input id="login-email" type="email" placeholder="Email" required="">
+          <input id="login-password" type="password" placeholder="Password" required="">
+          <button id="login-btn" class="button button-primary">Login</button>
+          <p>Don't have an account? <button id="switch-signup" type="button" class="button button-secondary">Sign up</button></p>
+          <p id="login-error" style="color:#fca5a5;"></p>
+        </div>
+        <div id="signup-form" class="auth-form" style="display:none;">
+          <h2>Create Account</h2>
+          <input id="signup-email" type="email" placeholder="Email" required="">
+          <input id="signup-password" type="password" placeholder="Password" required="">
+          <input id="signup-confirm" type="password" placeholder="Confirm password" required="">
+          <select id="signup-age">
+            <option value="">Select age</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+            <option value="12">12</option>
+            <option value="13">13</option>
+            <option value="14">14</option>
+            <option value="15">15</option>
+            <option value="16">16</option>
+            <option value="17">17</option>
+            <option value="18">18</option>
+            <option value="19">19</option>
+            <option value="20">20</option>
+            <option value="21">21</option>
+            <option value="22">22</option>
+            <option value="23">23</option>
+            <option value="24">24</option>
+            <option value="25">25</option>
+            <option value="26">26</option>
+            <option value="27">27</option>
+            <option value="28">28</option>
+            <option value="29">29</option>
+            <option value="30">30</option>
+            <option value="31">31</option>
+            <option value="32">32</option>
+            <option value="33">33</option>
+            <option value="34">34</option>
+            <option value="35">35</option>
+            <option value="36">36</option>
+            <option value="37">37</option>
+            <option value="38">38</option>
+            <option value="39">39</option>
+            <option value="40">40</option>
+            <option value="41">41</option>
+            <option value="42">42</option>
+            <option value="43">43</option>
+            <option value="44">44</option>
+            <option value="45">45</option>
+            <option value="46">46</option>
+            <option value="47">47</option>
+            <option value="48">48</option>
+            <option value="49">49</option>
+            <option value="50">50</option>
+            <option value="51">51</option>
+            <option value="52">52</option>
+            <option value="53">53</option>
+            <option value="54">54</option>
+            <option value="55">55</option>
+            <option value="56">56</option>
+            <option value="57">57</option>
+            <option value="58">58</option>
+            <option value="59">59</option>
+            <option value="60">60</option>
+          </select>
+          <select id="signup-timezone">
+            <option value="">Select timezone</option>
+            <option value="EST">EST</option>
+            <option value="EDT">EDT</option>
+            <option value="CST">CST</option>
+            <option value="CDT">CDT</option>
+            <option value="MST">MST</option>
+            <option value="MDT">MDT</option>
+            <option value="PST">PST</option>
+            <option value="PDT">PDT</option>
+            <option value="GMT">GMT</option>
+            <option value="UTC">UTC</option>
+            <option value="EU">EU</option>
+            <option value="NA">NA</option>
+            <option value="Asia">Asia</option>
+            <option value="Oceania">Oceania</option>
+          </select>
+          <fieldset style="border:none;padding:0;margin:0;">
+            <legend style="font-weight:700;margin:0 0 0.75rem;color:#cbd5e1;">Optional gamer handles</legend>
+            <input id="signup-psn" type="text" placeholder="PSN name (optional)">
+            <input id="signup-xbox" type="text" placeholder="Xbox name (optional)">
+            <input id="signup-switch" type="text" placeholder="Nintendo name (optional)">
+            <input id="signup-discord" type="text" placeholder="Discord account (optional)">
+          </fieldset>
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;align-items:center;">
+            <button id="signup-btn" class="button button-primary">Sign up</button>
+            <button id="signup-skip" type="button" class="button button-secondary">Skip</button>
+          </div>
+          <p>Already have an account? <button id="switch-login" type="button" class="button button-secondary">Login</button></p>
+          <p id="signup-error" style="color:#fca5a5;"></p>
+        </div>
+      </div>
+    </div>
+
+    <div id="profile-modal" class="modal" style="display:none;">
+      <div class="modal-content profile-modal-content" style="max-width:760px; width:min(92vw, 760px);">
+        <button id="close-profile-modal" class="modal-close" type="button">×</button>
+        <h2 id="profile-modal-title">Player Profile</h2>
+        <div id="profile-content"></div>
+      </div>
+    </div>
+
+    <!-- Avatar Selection Modal -->
+    <div id="avatar-modal" class="modal" style="display:none;">
+      <div class="modal-content">
+        <h2>Choose your display name and avatar</h2>
+        <input id="display-name" type="text" placeholder="Display name (e.g., DragonSlayer)">
+        <div class="avatar-grid" id="avatar-grid"></div>
+        <button id="confirm-avatar" class="button button-primary">Continue</button>
+      </div>
+    </div>
+
+    <!-- Chat Panel -->
+    <aside id="chat-panel" class="chat-panel" aria-label="Messages panel">
+      <div class="chat-header">
+        <h3>Messages</h3>
+        <div class="chat-tabs">
+          <button id="tab-requests" class="chat-tab active">Requests</button>
+          <button id="tab-chats" class="chat-tab">Chats</button>
+        </div>
+      </div>
+      <div id="chat-requests" class="chat-requests panel active">
+        <h4>Incoming requests</h4>
+        <div id="requests-list"><div class="request-item"><div class="request-meta"><strong>Grayson</strong> wants to chat with <em>Grayplayz-_-</em><br><small>1:12:42 PM</small></div><div class="request-actions"><div>Status: accepted</div></div></div><div class="request-item"><div class="request-meta"><strong>Grayplayz-_-</strong> wants to chat with <em>Grayplayz-_-</em><br><small>1:08:52 PM</small></div><div class="request-actions"><div>Status: accepted</div></div></div><div class="request-item"><div class="request-meta"><strong>Guest</strong> wants to chat with <em>Grayplayz-_-</em><br><small>12:48:42 PM</small></div><div class="request-actions"><div>Status: accepted</div></div></div><div class="request-item"><div class="request-meta"><strong>Guest</strong> wants to chat with <em>Grayplayz-_-</em><br><small>12:48:28 PM</small></div><div class="request-actions"><div>Status: accepted</div></div></div><div class="request-item"><div class="request-meta"><strong>Grayplayz-_-</strong> wants to chat with <em>Grayplayz-_-</em><br><small>12:43:36 PM</small></div><div class="request-actions"><div>Status: accepted</div></div></div><div class="request-item"><div class="request-meta"><strong>Grayplayz-_-</strong> wants to chat with <em>Grayplayz-_-</em><br><small>12:15:44 AM</small></div><div class="request-actions"><div>Status: accepted</div></div></div><div class="request-item"><div class="request-meta"><strong>Grayplayz-_-</strong> wants to chat with <em>Grayplayz-_-</em><br><small>11:51:50 PM</small></div><div class="request-actions"><div>Status: declined</div></div></div><div class="request-item"><div class="request-meta"><strong>Grayplayz-_-</strong> wants to chat with <em>Grayplayz-_-</em><br><small>11:51:47 PM</small></div><div class="request-actions"><div>Status: declined</div></div></div><div class="request-item"><div class="request-meta"><strong>Grayplayz-_-</strong> wants to chat with <em>Grayplayz-_-</em><br><small>11:51:44 PM</small></div><div class="request-actions"><div>Status: declined</div></div></div><div class="request-item"><div class="request-meta"><strong>Grayson</strong> wants to chat with <em>Grayplayz-_-</em><br><small>9:53:19 PM</small></div><div class="request-actions"><div>Status: accepted</div></div></div><div class="request-item"><div class="request-meta"><strong>Grayplayz-_-</strong> wants to chat with <em>RBX_Gamer</em><br><small>9:50:14 PM</small></div><div class="request-actions"><div>Status: declined</div></div></div><div class="request-item"><div class="request-meta"><strong>Grayplayz-_-</strong> wants to chat with <em>RBX_Gamer</em><br><small>9:50:11 PM</small></div><div class="request-actions"><div>Status: declined</div></div></div><div class="request-item"><div class="request-meta"><strong>Grayplayz-_-</strong> wants to chat with <em>Grayplayz-_-</em><br><small>9:50:06 PM</small></div><div class="request-actions"><div>Status: declined</div></div></div><div class="request-item"><div class="request-meta"><strong>Grayplayz-_-</strong> wants to chat with <em>Grayplayz-_-</em><br><small>9:50:01 PM</small></div><div class="request-actions"><div>Status: accepted</div></div></div></div>
+      </div>
+      <div id="chat-list" class="chat-list panel" style="display:none;">
+        <h4>Your chats</h4>
+        <div id="chats-list"><div class="chat-item"><div><div>Grayson &amp; Grayplayz-_-<br><small>8/5/2026, 1:12:44 PM</small></div></div><div class="chat-item-actions"><button class="button button-primary">Open</button><button class="button button-secondary">Delete</button><button class="button button-secondary">Block</button></div></div><div class="chat-item"><div><div>Grayplayz-_- &amp; Grayplayz-_-<br><small>8/5/2026, 1:08:54 PM</small></div></div><div class="chat-item-actions"><button class="button button-primary">Open</button><button class="button button-secondary">Delete</button><button class="button button-secondary">Block</button></div></div><div class="chat-item"><div><div>Grayplayz-_-<br><small>8/5/2026, 12:48:44 PM</small></div></div><div class="chat-item-actions"><button class="button button-primary">Open</button><button class="button button-secondary">Delete</button><button class="button button-secondary">Block</button></div></div></div>
+      </div>
+      <div id="chat-window" class="chat-window" style="display:none;">
+        <div id="chat-messages" class="chat-messages"></div>
+        <div class="chat-input">
+          <input id="chat-text" type="text" placeholder="Write a message...">
+          <button id="chat-1v1" type="button" class="button button-secondary">1v1</button>
+          <button id="chat-send" type="button" class="button button-primary">Send</button>
+        </div>
+      </div>
+    </aside>
+
+    <script src="./Teamup.gg_files/script.js"></script>
+
+
+</main></body></html>
